@@ -1,6 +1,6 @@
 import React from 'react'
 import Navbar from './components/Navbar'
-import { Route, useLocation } from 'react-router-dom'
+import { Routes,Route, useLocation } from 'react-router-dom'
 import Home from './Pages/Home';
 
 const App = () => {
@@ -15,7 +15,7 @@ const App = () => {
 <Routes>
 
 
-  <Route path='/' element={<Home></Home>}></Route>
+  <Route path='/' element={<Home/>}></Route>
 </Routes>
 
 
