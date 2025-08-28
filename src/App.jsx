@@ -1,0 +1,27 @@
+import React from 'react'
+import Navbar from './components/Navbar'
+import { Route, useLocation } from 'react-router-dom'
+import Home from './Pages/Home';
+
+const App = () => {
+
+  const isOwner=useLocation().pathname.includes("owner");
+  return (
+    <div>
+
+      {!isOwner&&<Navbar/>}
+      <div className='min-h-[70vh]'>
+
+<Routes>
+
+
+  <Route path='/' element={<Home></Home>}></Route>
+</Routes>
+
+
+      </div>
+    </div>
+  )
+}
+
+export default App
